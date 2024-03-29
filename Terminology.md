@@ -30,6 +30,7 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 | NoFlo | Node | Component | Process | Port| Connection | Graph | Subgraph | Network | Information Packet |
 | Node-RED | Node | Function Node | Node | Input, Output | Wire | Flow | Subflow | - | Message |
 | Apache NiFi | Processor | Processor | Processor | - | Connection | Process Group | Process Group | - | FlowFile |
+| vvvv | Node | Operation | Process | Pin | Link | Patch | Group | - | Data |
 | Max/MSP | Object | Object | Object | Inlet, Outlet | ? | Patch | - | - | - | Message |
 | Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Submacro | - | Message |
 | LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Sub-routine | - | Signal |
