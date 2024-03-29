@@ -32,4 +32,5 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 | Max/MSP | Object | Object | Object | Inlet, Outlet | ? | Patch | - | - | - | Message |
 | Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Submacro | - | Message |
 | LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Sub-routine | - | Signal |
+| Apache Spark | Operation | Operation | - | Input, Output | - | Workflow | - | - | Data Stream, Data Frame |
 
