@@ -21,3 +21,15 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 * **Subnet** - a graph that exposes inports and outports and is reused as a component itself. _Syn.: subgraph, composite component._
 * **Substream** - a stream nested within another (parent) stream and containing control (bracket) IPs.
 * **Thread** - operating system parallel execution primitive with shared memory.
+
+## Term matching table across different dataflow frameworks and methodologies
+
+| Framework | Building block | Code block | Run-time block instance | Input/Output | Connection | Graph | Sub-graph | Graph at run-time | Message |
+|-----------|-------|-|-|-|-|-|-|-|-|
+| Flow-based Programming | Component | Component | Process | Port | Connection | Graph | Subgraph | Graph | Information Packet |
+| NoFlo | Node | Component | Process | Port| Connection | Graph | Subgraph | Network | Information Packet |
+| Node-RED | Node | Function Node | Node | Input, Output | Wire | Flow | Subflow | - | Message |
+| Max/MSP | Object | Object | Object | Inlet, Outlet | ? | Patch | - | - | - | Message |
+| Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Submacro | - | Message |
+| LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Sub-routine | - | Signal |
+
