@@ -24,18 +24,18 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 
 ## Term matching table across different dataflow languages, dataflow and pipeline frameworks
 
-| Framework | Building block | Code block | Run-time block instance | Input/Output | Connection | Graph | Sub-graph | Graph at run-time | Message |
-|-----------|-------|-|-|-|-|-|-|-|-|
-| Flow-based Programming | Component | Component | Process | Port | Connection | Graph | Subgraph | Graph | Information Packet |
-| NoFlo | Node | Component | Process | Port| Connection | Graph | Subgraph | Network | Information Packet |
-| Node-RED | Node | Function Node | Node | Input, Output | Wire | Flow | Subflow | - | Message |
-| Apache NiFi | Processor | Processor | Processor | - | Connection | Process Group | Process Group | - | FlowFile |
-| vvvv | Node | Operation | Process | Pin | Link | Patch | Group | - | Data |
-| Max/MSP | Object | Object | Object | Inlet, Outlet | ? | Patch | - | - | - | Message |
-| Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Submacro | - | Message |
-| LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Sub-routine | - | Signal |
-| Apache Spark | Operation | Operation | - | Input, Output | - | Workflow | - | - | Data Stream, Data Frame |
-| Apache Flink | Operator | Transformation | - | Input, Output | Data Stream | Dataflow | - | - | Data Stream |
-| Apache Beam | Transform | Transform | - | Input, Output | Collection | Pipeline | - | - | Element |
-| Apache Airflow | Operator | Operator | Task | Argument, Output | Dependency | DAG | - | - | - |
-| TensorFlow | Operation | Function | - | - | - | Graph | Layer | - | Tensor |
+| Framework | Building block | Code block | Run-time block instance | Input/Output | Connection | Graph | Message |
+|-----------|-------|-|-|-|-|-|-|
+| Flow-based Programming | Component | Component | Process | Port | Connection | Graph | Information Packet |
+| NoFlo | Node | Component | Process | Port| Connection | Graph | Information Packet |
+| Node-RED | Node | Function Node | Node | Input, Output | Wire | Flow | Message |
+| Apache NiFi | Processor | Processor | Processor | - | Connection | Process Group | FlowFile |
+| vvvv | Node | Operation | Process | Pin | Link | Patch| Data |
+| Max/MSP | Object | Object | - | Inlet, Outlet | ? | Patch | Message |
+| Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Message |
+| LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Signal |
+| Apache Spark | Operation | Operation | - | Input, Output | - | Workflow | Data Stream, Data Frame |
+| Apache Flink | Operator | Transformation | - | Input, Output | Data Stream | Dataflow | Data Stream |
+| Apache Beam | Transform | Transform | - | Input, Output | Collection | Pipeline | Element |
+| Apache Airflow | Operator | Operator | Task | Argument, Output | Dependency | DAG | - |
+| TensorFlow | Operation | Function | - | - | - | Graph | Tensor |
