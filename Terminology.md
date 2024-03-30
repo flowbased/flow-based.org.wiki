@@ -34,6 +34,8 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 | Max/MSP | Object | Object | - | Inlet, Outlet | ? | Patch | Message |
 | Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Message |
 | LabVIEW | Virtual Instrument | Function | - | Connector | Connection | Diagram | Signal |
+| VHDL | Entity | Entity | Component | Port | Port Map | Dataflow | Signal |
+| Verilog | Module | Module | - | Port | Connection | Module | Signal |
 | Apache Spark | Operation | Operation | - | Input, Output | - | Workflow | Data Stream, Data Frame |
 | Apache Flink | Operator | Transformation | - | Input, Output | Data Stream | Dataflow | Data Stream |
 | Apache Beam | Transform | Transform | - | Input, Output | Collection | Pipeline | Element |
