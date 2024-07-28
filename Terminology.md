@@ -41,3 +41,4 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 | Apache Beam | Transform | Transform | - | Input, Output | Collection | Pipeline | Element |
 | Apache Airflow | Operator | Operator | Task | Argument, Output | Dependency | DAG | - |
 | TensorFlow | Operation | Function | - | - | - | Graph | Tensor |
+| Protoflow | Block | Block | Process | Port | Connection | System | Message |
