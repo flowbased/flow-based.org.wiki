@@ -29,7 +29,7 @@ Common terms in the flow-based world and their explanation. Below each paragraph
 | Flow-based Programming | Component | Component | Process | Port | Connection | Graph | Information Packet |
 | NoFlo | Node | Component | Process | Port| Connection | Graph | Information Packet |
 | Node-RED | Node | Function Node | Node | Input, Output | Wire | Flow | Message |
-| Apache NiFi | Processor | Processor | Processor | - | Connection | Process Group | FlowFile |
+| Apache NiFi | Processor | Processor | Processor | Relationship | Connection | Process Group | FlowFile |
 | vvvv | Node | Operation | Process | Pin | Link | Patch| Data |
 | Max/MSP | Object | Object | - | Inlet, Outlet | ? | Patch | Message |
 | Quartz Composer | Patch | Patch | - | Parameter | Connection | Macro | Message |
