@@ -1,5 +1,5 @@
-* [Ioflo github](https://github.com/ioflo)
-* [Ioflo home](http://ioflo.com)
+## 🐍 Python
+* [Ioflo](https://github.com/ioflo) - Flow Based Programming Framework for Python
 
 ## 🦀 Rust
 * [Async-Flow](https://github.com/artob/async-flow) - Async abstractions for flow-based programming in Rust. Build reusable, interconnected dataflow components called blocks.
